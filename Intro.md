@@ -1,6 +1,5 @@
 Welcome to the Github-Users-App wiki!
 
-
 This page shows a successful API fetch rendering the result from the Github Users API
 ![app1](https://moutarmo.sirv.com/GithubUsersApp/app3.png)
 
@@ -15,3 +14,9 @@ The home page says loading because I need to configure the app to pass data from
 
 The function on the submit button fires and updates the URL but its not rerendering the component with the new url for some reason. 
 ![app4](https://moutarmo.sirv.com/GithubUsersApp/app4.png)
+
+
+
+
+
+
